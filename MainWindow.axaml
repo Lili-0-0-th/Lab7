@@ -1,0 +1,19 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Lab7.MainWindow"
+        Title="Lab7">
+	<StackPanel Margin="20" Spacing="10">
+		<TextBlock Text="Wprowadź sekwencję DNA (A, C, G, T):" FontSize="16"/>
+
+		<TextBox x:Name="txtDnaInput" Height="100" TextWrapping="Wrap" AcceptsReturn="True"/>
+
+		<Button Content="Analizuj DNA" Click="BtnOblicz_Click" HorizontalAlignment="Center" Padding="10"/>
+
+		<TextBlock Text="Wyniki (sekwencje o długości 4):" Margin="0, 10, 0, 0"/>
+
+		<TextBox x:Name="txtWyniki" Height="150" IsReadOnly="True" TextWrapping="Wrap"/>
+	</StackPanel>
+</Window>
